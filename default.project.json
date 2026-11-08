@@ -1,0 +1,23 @@
+{
+  "name": "last-lantern",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "LastLantern": {
+        "$path": "src/shared/LastLantern"
+      }
+    },
+    "ServerScriptService": {
+      "LanternServer": {
+        "$path": "src/server/LanternServer.server.luau"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "LanternGame": {
+          "$path": "src/client/LanternGame.client.luau"
+        }
+      }
+    }
+  }
+}
