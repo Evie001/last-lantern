@@ -6,6 +6,18 @@ to survive until dawn.
 
 Built in **Luau** with **Roblox Studio**. The source is organized for **Rojo**.
 
+## Screenshots
+
+![The Lantern Keeper uses Lantern Flare as a horde closes in around a shrine](docs/screenshots/lantern-hollow-combat.jpg)
+
+*Fighting the horde in Lantern Hollow.*
+
+| Chapter lobby | Level-up choices |
+| --- | --- |
+| ![The Last Lantern lobby with Lantern Hollow selected](docs/screenshots/chapter-lobby.jpg) | ![Three level-up choices for weapons and charms during a run](docs/screenshots/level-up-choices.jpg) |
+
+Captured during a Roblox Studio playtest.
+
 ## Features
 
 - **5 chapters** with rising difficulty, a final boss for each, and **Endless Night** after you clear Chapter 5
