@@ -1,11 +1,10 @@
-# 🏮 Last Lantern
+# Last Lantern
 
-An original horde-survival game for Roblox. You carry the last lantern through a haunted
-night, survive waves of enemies, level up abilities and face a boss at the end of each chapter.
+Last Lantern is an original top-down horde survival game for Roblox. Carry the last lantern
+through a haunted night, build up your abilities as you level, and defeat each chapter’s boss
+to survive until dawn.
 
-Built in Luau with an AI coding assistant connected directly to Roblox Studio.
-
----
+Built in **Luau** with **Roblox Studio**. The source is organized for **Rojo**.
 
 ## Features
 
@@ -17,6 +16,16 @@ Built in Luau with an AI coding assistant connected directly to Roblox Studio.
 - **Lobby** with hero upgrades, a shop, daily missions, challenges and a **Codex**
 - **3 Relic game passes** (Robux) with server-side ownership checks
 - Low-detail mode, saved settings, pause menu with damage breakdown, off-screen enemy arrows
+
+### Keyboard controls
+
+| Action | Keys |
+| --- | --- |
+| Move | `WASD` or arrow keys |
+| Dash | `Space` or `Left Shift` |
+| Lantern Flare | `E` |
+| Activate a Relic | `Q` |
+| Pause | `P` or `Tab` |
 
 ## Architecture
 
@@ -36,33 +45,31 @@ src/
 
 **Key design decisions**
 
-- **Runs are simulated on the client.** That allows hundreds of enemies and lets the level-up menu
-  pause time without lag. The server only accepts run results within what's actually possible.
-- **The server owns the save.** Gold, upgrades and unlocks change only on the server. Treasure gold
-  is capped server-side so it can't be farmed.
-- **Data-driven tuning.** Balance lives in `Config` and `Meta`, so designing doesn't mean editing code.
-- **No leaderboards yet.** They're held back on purpose until cheat protection is stronger.
+- **Client-side runs.** The client simulates enemy waves and pauses combat while players choose a level-up ability.
+- **Server-side progression.** The server validates run results and manages gold, upgrades, unlocks and game pass ownership.
+- **Data-driven tuning.** `Config` holds combat balance and `Meta` defines progression and rewards.
 
 ## How it was built
 
-I build Last Lantern with an AI coding assistant connected to Roblox Studio through MCP. It can
-read and edit scripts, run playtests, take screenshots and publish through Roblox Open Cloud.
-I handle design, direction and decisions. The assistant implements, and we verify together:
+I lead the game design and development decisions. I work with an AI coding assistant connected
+to Roblox Studio through MCP. I use automated playtests to compare balance changes, review visual
+changes in screenshots, and test save logic with a mock DataStore before checking it live.
 
-- **Automated bot playtests** to compare balance changes (treated as noisy evidence, not proof)
-- **Screenshots** of every visual change, adjusted until they look right
-- **Mock DataStore tests** for save logic, followed by live checks
+## Running in Roblox Studio
 
-## Running it
+This repository contains the game scripts. To run the game, you also need the original Roblox
+place file, which contains the map, models and other place assets.
 
-The repo holds the game's code. The map, models and UI assets live in the Roblox place file.
-The layout follows [Rojo](https://rojo.space) conventions (`default.project.json`), so the
-scripts can be synced into a place that has the map.
+1. Open the Last Lantern place in Roblox Studio.
+2. Run `rojo serve` from this repository and connect using the Studio plugin.
+3. Press **Play** in Studio to playtest.
+
+[Rojo documentation](https://rojo.space/docs/v7/)
 
 ## Status
 
-Work in progress. Next up: confirming saves on live servers, phone controls, leaderboards with
-anti-cheat, and a public launch.
+Last Lantern is in development. The roadmap includes live save verification, mobile playtesting,
+leaderboards, and a public Roblox launch.
 
 ---
 
